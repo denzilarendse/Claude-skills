@@ -1947,6 +1947,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[abhijeeth12/igotchu](https://github.com/abhijeeth12/igotchu)** - Evidence-gated security, SEO, and production-readiness audit skill
 - **[LumioGames/LumioAgentSpec](https://github.com/LumioGames/LumioAgentSpec)** - Spec-driven agent workflows with independent adversarial code review
 - **[pnetcloud/plex](https://github.com/pnetcloud/plex-ai)** - Coordinate coding agents across Codex, Claude Code and Antigravity
+- **[lightsmite/security-check](https://github.com/lightsmite/fixlane-plugin/tree/main/skills/security-check)** - Check developer software against exploited CVEs with reviewed fixes
 
 </details>
 
