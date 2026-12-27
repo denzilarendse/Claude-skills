@@ -1987,6 +1987,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[avalonreset/cto-legends](https://github.com/avalonreset/cto-legends/blob/main/cto_legends/SKILL.md)** - Single-skill CLI router loading isolated agent modules on demand
 - **[tinyfish-io/use-tinyfish](https://github.com/tinyfish-io/tinyfish-cookbook/tree/main/skills/use-tinyfish)** - Search the web, read pages, and automate websites
 - **[shifulegend/claude-ready](https://github.com/shifulegend/claude-ready/tree/main/skills/claude-ready)** - Audits a repo, then writes CLAUDE.md, rules, permissions, and hooks
+- **[Noop-P/prompt-generation](https://github.com/Noop-P/prompt-generation-skill)** - Grills 3 questions, emits strict XML prompts with verification criteria
 
 </details>
 
