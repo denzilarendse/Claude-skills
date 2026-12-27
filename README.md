@@ -1910,6 +1910,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[TencentEdgeOne/edgeone-makers-tools](https://github.com/TencentEdgeOne/edgeone-makers-tools)** - Build and deploy full-stack apps to EdgeOne Makers
 - **[TestSprite/testsprite-verify](https://github.com/TestSprite/testsprite-cli/blob/main/skills/testsprite-verify.skill.md)** - Runs TestSprite end-to-end tests after each feature lands
 - **[lusor-ai/skills](https://github.com/lusor-ai/lusor/tree/main/skills)** - Phone app skills for agents on real iPhone and Android
+- **[lusor-ai/phone-cli](https://github.com/lusor-ai/phone-cli/tree/main/skills/phone)** - Control real iPhones (iOS 27+) and Androids via CLI
 - **[mintdotgg/mint-threejs-skills](https://github.com/mintdotgg/mint-threejs-skills)** - Build Three.js apps and games with Mint MCP 3D assets
 - **[sendbird/sendbird-client-plugin](https://github.com/sendbird/sendbird-client-plugin)** - Sendbird Chat, UIKit and Calls for iOS, Android and React
 - **[caru-ini/stack-diagram](https://github.com/caru-ini/stack-diagram)** - Architecture diagrams of your stack with official logos
