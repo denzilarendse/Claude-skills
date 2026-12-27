@@ -1618,6 +1618,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[ParthJadhav/app-store-screenshots](https://github.com/ParthJadhav/app-store-screenshots)** - Designs localized App Store and Google Play screenshot sets
 - **[Sequenzy/sequenzy-email-marketing](https://github.com/Sequenzy/skills/tree/main/skills/sequenzy-email-marketing)** - Manage Sequenzy campaigns, sequences, subscribers, and transactional email
 - **[openclips/skills](https://github.com/openclips/skills)** - Multi-model video ads, reels, and carousels with Brand Memory
+- **[HopLittleBunny/write-like-me](https://github.com/HopLittleBunny/write-like-me/tree/main/skills/write-like-me)** - Drafts posts and emails from an editable writing profile
 
 </details>
 
