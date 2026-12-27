@@ -1711,6 +1711,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[JasperLin2333/yuanxing](https://github.com/JasperLin2333/yuanxing)** - Interactive AI prototyping workbench with flow canvas and PRD
 - **[AlphaMao1/AlphaMao_Skills](https://github.com/AlphaMao1/AlphaMao_Skills)** - Agent workflows for creator research, course planning, and prototyping
 - **[huytieu/COG-second-brain](https://github.com/huytieu/COG-second-brain)** - Self-evolving Obsidian second brain with 49 skills and verification
+- **[qiukangxunc-max/agent-delivery-quality](https://github.com/qiukangxunc-max/agent-delivery-quality)** - Three-gate acceptance for agent deliverables: evidence, handoff, visual check.
 
 </details>
 
@@ -1935,6 +1936,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[komako-workshop/find-design-skills](https://github.com/komako-workshop/awesome-tested-design-skills/tree/main/skills/find-design-skills)** - Search and compare 800+ tested open-source design skills
 - **[Correr-Zhou/code2image-master](https://github.com/Correr-Zhou/code2image-master)** - Turn prompts into high-quality, editable artwork drawn with code
 - **[IvanRublev/qa-signoff](https://github.com/IvanRublev/qa-signoff)** - Playwright regression tests for heavy multi-role, multi-device web apps
+- **[qiukangxunc-max/full-extraction-completeness](https://github.com/qiukangxunc-max/full-extraction-completeness)** - Full-content extraction with checklist ledger and count-based coverage.
 
 </details>
 
@@ -2102,6 +2104,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[auraflaa/yolf](https://github.com/auraflaa/yolf/tree/main/skills/yolf)** - Training-free adaptive small-object detection for high-resolution imagery
 - **[klingai-tech/skills](https://github.com/klingai-tech/skills)** - Official Kling AI skills for video, image, and audio generation
 - **[PlotPartyAI/screenplay-skills](https://github.com/PlotPartyAI/screenplay-skills)** - AI microdrama script writing and shot breakdown skills
+- **[qiukangxunc-max/cn-life-assistant](https://github.com/qiukangxunc-max/cn-life-assistant)** - Handle Chinese daily-life tasks: price protection, refunds, bills, travel.
 
 </details>
 
