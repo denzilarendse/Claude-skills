@@ -2141,6 +2141,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[samvallad33/vestige-guardrails](https://github.com/samvallad33/vestige/tree/main/skills/vestige-guardrails)** - Blocks destructive shell commands and stores cross-session codebase memory.
 
 </details>
+- **[1sadjlk/digibouquet-ai-mcp](https://github.com/1sadjlk/digibouquet-ai-mcp)** - Zero-auth Remote MCP & agent skills for crafting openable-envelope digital flower bouquets with music and share links (`https://digibouquetai.com/mcp`)
 
 
 
