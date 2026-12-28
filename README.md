@@ -2141,6 +2141,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[samvallad33/vestige-guardrails](https://github.com/samvallad33/vestige/tree/main/skills/vestige-guardrails)** - Blocks destructive shell commands and stores cross-session codebase memory.
 
 </details>
+- **[1sadjlk/half-and-half-mcp](https://github.com/1sadjlk/half-and-half-mcp)** - Read-only Remote MCP & agent skills for 5-language blind split-canvas drawing prompts and exquisite corpse party planning (`https://halfandhalf.games/mcp`)
 
 
 
