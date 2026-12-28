@@ -2141,6 +2141,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[samvallad33/vestige-guardrails](https://github.com/samvallad33/vestige/tree/main/skills/vestige-guardrails)** - Blocks destructive shell commands and stores cross-session codebase memory.
 
 </details>
+- **[1sadjlk/beadpattern-mcp](https://github.com/1sadjlk/beadpattern-mcp)** - Zero-auth Remote MCP & agent skills for converting photos into Perler, Hama, Artkal, and MARD fuse-bead patterns with BOM counts (`https://beadpattern.net/mcp`)
 
 
 
