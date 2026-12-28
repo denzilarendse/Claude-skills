@@ -2105,6 +2105,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[pihu26112005/one-take-ink-story](https://github.com/pihu26112005/claude-editing-skills/tree/main/skills/169-ai-one-take-ink-story)** - Ink-wash story reels in one continuous camera move
 - **[JunLin615/optical-design](https://github.com/JunLin615/os-optics-kit/tree/main/skills/optical-design)** - Optical design, ray tracing, and 3D physical optics simulation
 - **[AlphaMao1/AlphaMao-technology-mapping](https://github.com/AlphaMao1/AlphaMao-technology-mapping)** - Map technology lineages and commercialization with sources and diagrams
+- **[AlphaMao1/contract-state-machine](https://github.com/AlphaMao1/AlphaMao_Skills/tree/main/skills/contract-state-machine)** - Deterministic Python state-machine auditor for complex M&A, SPA/SHA, and escrow contracts: strips Word redlines, exhaustively finds deadlocks and counterparty lock-in traps, and regression-tests redline patches
 - **[tasteray/elicitation](https://github.com/tasteray/skills/tree/main/elicitation)** - Uncover user values and taste through natural conversation
 - **[tasteray/recommendations](https://github.com/tasteray/skills/tree/main/recommendations)** - Explained, taste-matched recommendations across movies, books, and games
 - **[felipealvarenga/fintech-skills](https://github.com/felipealvarenga/fintech-skills)** - 13 fintech engineering skills with vectors and measured evals
