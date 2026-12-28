@@ -2141,6 +2141,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[samvallad33/vestige-guardrails](https://github.com/samvallad33/vestige/tree/main/skills/vestige-guardrails)** - Blocks destructive shell commands and stores cross-session codebase memory.
 
 </details>
+- **[1sadjlk/birthday-website-maker-mcp](https://github.com/1sadjlk/birthday-website-maker-mcp)** - Remote MCP server and agent skill for building interactive birthday websites, musical greeting cards, and virtual birthday cakes (`https://birthdaywebsite.app/mcp`)
 
 
 
