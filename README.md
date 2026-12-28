@@ -1948,6 +1948,8 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[LumioGames/LumioAgentSpec](https://github.com/LumioGames/LumioAgentSpec)** - Spec-driven agent workflows with independent adversarial code review
 - **[pnetcloud/plex](https://github.com/pnetcloud/plex-ai)** - Coordinate coding agents across Codex, Claude Code and Antigravity
 
+- **[imtiazrayhan/agentscamp-library](https://github.com/imtiazrayhan/agentscamp-library)** - 168 format-validated coding, security, database, and DevOps agent skills (plus 89 subagents and 88 slash commands) installable via `npx agentscamp`
+
 </details>
 
 <details>
