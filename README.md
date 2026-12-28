@@ -1948,6 +1948,17 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[LumioGames/LumioAgentSpec](https://github.com/LumioGames/LumioAgentSpec)** - Spec-driven agent workflows with independent adversarial code review
 - **[pnetcloud/plex](https://github.com/pnetcloud/plex-ai)** - Coordinate coding agents across Codex, Claude Code and Antigravity
 
+- **[froala/froala-ai-assist](https://github.com/froala/froala-skills/tree/master/skills/froala-ai-assist)** - Integrate AI-assisted editing with secure backend connections.
+- **[froala/froala-custom-plugins](https://github.com/froala/froala-skills/tree/master/skills/froala-custom-plugins)** - Build custom Froala editor plugins, commands, and buttons.
+- **[froala/froala-document-features](https://github.com/froala/froala-skills/tree/master/skills/froala-document-features)** - Implement Word, Markdown, Track Changes, and collaboration features.
+- **[froala/froala-error-diagnosis](https://github.com/froala/froala-skills/tree/master/skills/froala-error-diagnosis)** - Diagnose editor initialization, configuration, and plugin issues.
+- **[froala/froala-filestack-integration](https://github.com/froala/froala-skills/tree/master/skills/froala-filestack-integration)** - Integrate Filestack file pickers and media uploads.
+- **[froala/froala-initialization-and-sdks](https://github.com/froala/froala-skills/tree/master/skills/froala-initialization-and-sdks)** - Initialize Froala across JavaScript frameworks and SDKs.
+- **[froala/froala-methods-and-events](https://github.com/froala/froala-skills/tree/master/skills/froala-methods-and-events)** - Use editor methods, events, and content APIs.
+- **[froala/froala-migrate](https://github.com/froala/froala-skills/tree/master/skills/froala-migrate)** - Migrate existing rich text editor integrations to Froala.
+- **[froala/froala-upgrade](https://github.com/froala/froala-skills/tree/master/skills/froala-upgrade)** - Upgrade Froala versions and resolve compatibility issues.
+- **[froala/froala-uploads-and-storage](https://github.com/froala/froala-skills/tree/master/skills/froala-uploads-and-storage)** - Implement secure uploads with server SDKs and cloud storage.
+
 </details>
 
 <details>
