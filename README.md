@@ -1619,6 +1619,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[Sequenzy/sequenzy-email-marketing](https://github.com/Sequenzy/skills/tree/main/skills/sequenzy-email-marketing)** - Manage Sequenzy campaigns, sequences, subscribers, and transactional email
 - **[openclips/skills](https://github.com/openclips/skills)** - Multi-model video ads, reels, and carousels with Brand Memory
 
+- **[1sadjlk/productshot-ai-mcp](https://github.com/1sadjlk/productshot-ai-mcp)** - Ecommerce product photography agent skills and remote MCP server (`https://productshotai.app/mcp`) with Product Lock (up to 14 reference images), 36 scene templates, and 15 aspect ratios.
 </details>
 
 <details>
