@@ -1517,6 +1517,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 
 - **[qdrant/skills](https://github.com/qdrant/skills)** - Agent skills for Qdrant vector search, covering scaling, performance optimization, search quality, monitoring, deployment, model migration, version upgrades, and SDK usage across Python, TypeScript, Rust, Go, .NET, and Java
 - **[zilliztech/milvus-skill](https://github.com/zilliztech/milvus-skill)** - Manage Milvus collections, indexes, vector searches, and RAG workflows
+- **[yugnormand/local-rag-text2sql-duckdb](https://github.com/yugnormand/rag-text2sql-duckdb-local/tree/main/skills/local-rag-text2sql-duckdb)** - 100% local RAG + Text-to-SQL on DuckDB with Ollama
 
 </details>
 
