@@ -1947,6 +1947,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[abhijeeth12/igotchu](https://github.com/abhijeeth12/igotchu)** - Evidence-gated security, SEO, and production-readiness audit skill
 - **[LumioGames/LumioAgentSpec](https://github.com/LumioGames/LumioAgentSpec)** - Spec-driven agent workflows with independent adversarial code review
 - **[pnetcloud/plex](https://github.com/pnetcloud/plex-ai)** - Coordinate coding agents across Codex, Claude Code and Antigravity
+- **[SHUN3225/android-pilot-cli](https://github.com/SHUN3225/android-pilot-cli)** - Drive Android apps over adb with live uiautomator locators
 
 </details>
 
